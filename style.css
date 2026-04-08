@@ -1,0 +1,75 @@
+body {
+  background: #1a1a1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+.envelope {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  background: #fff;
+  border: 2px solid #e91e63;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.envelope-lid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background: #e91e63;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  transition: transform 0.5s ease;
+}
+
+.envelope:hover .envelope-lid {
+  transform: rotateX(180deg);
+}
+
+.card-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: #fff;
+  width: 90%;
+  height: 90%;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  padding: 20px;
+  text-align: center;
+}
+
+.card-title {
+  color: #e91e63;
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+.card-body p {
+  margin: 8px 0;
+  color: #333;
+}
+
+.heart-seal {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  width: 30px;
+  height: 30px;
+  background: #e91e63;
+  clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 50% 80%, 18% 100%, 0 38%);
+}
